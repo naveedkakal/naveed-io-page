@@ -1130,6 +1130,11 @@
       g: ['LIVE', '0', 'databases'], stat: ['catalog feed', 'relayed forms'],
       back: ['The site keeps no data: it reads its catalog from a feed and relays its forms.', 'The worked example of how thin a shop’s website is allowed to be.', 'A real shop in Bloomingdale, IL.'],
       links: [['mhbuildstudio.com', 'https://mhbuildstudio.com'], ['case file', 'apps/mhbuild.html']] },
+    { n: 'Lookout', cert: '146bbf3', hue: 'lookout', art: 'gen:lookout', type: 'a macOS menu bar app for AI agents',
+      flav: 'See what your agents left running: ports, background tasks and orphaned servers, with who started each one.',
+      g: ['FREE', '~25', 'MB of RAM'], stat: ['Swift 6', 'zero dependencies'],
+      back: ['Walks each process’s parent chain, so a row reads “my-app · Next.js · Claude”, not a PID.', 'Flags servers whose agent already exited; one button clears them all.', 'Polls every 2.5s only while you look.'],
+      links: [['naveed.io/lookout', 'lookout/']] },
     { n: 'Cleanup Quest', cert: 'c0fda8f', hue: 'cleanup', art: 'gen:cleanup', type: 'a cleanup game for my kids · iOS',
       flav: 'Prop the phone up facing a messy room. It gives one spoken instruction at a time.',
       g: ['PAUSED', '40%', 'built'], stat: ['paused', 'QA has notes'],
@@ -1138,7 +1143,7 @@
   ]
   // six lead as full cards; the rest read as range, compact, so the binder says "loves to build", not "scattered"
   const LEAD = ['Weave', 'Burrow', 'Spitball', 'PicPost', 'Mispronounced', 'Know That?']
-  const REST = ['Codewrights', 'Traffic', 'Ember', 'Misra', 'OurWorkshop', 'Miscolored', 'PetalPost', 'Hunch', 'TV Cal', 'Car wash reviews', 'MH Build Studio', 'Hushbin', 'Cleanup Quest']
+  const REST = ['Codewrights', 'Traffic', 'Ember', 'Misra', 'OurWorkshop', 'Miscolored', 'PetalPost', 'Hunch', 'TV Cal', 'Car wash reviews', 'MH Build Studio', 'Hushbin', 'Lookout', 'Cleanup Quest']
   const byName = Object.fromEntries(CARDS.map((c) => [c.n, c]))
   CARDS.splice(0, CARDS.length, ...[...LEAD, ...REST].map((n) => byName[n]))
   function genArt(kind) {
@@ -1178,6 +1183,7 @@
       }
       case 'checks': return `<div class="gen" style="background:radial-gradient(110% 110% at 20% 0%,#2a2350,#0b0e15 70%);padding:9% 8%;display:grid;gap:5px;align-content:center">${[['AI answers', 'named · linked'], ['search health', '20 checks'], ['paperwork', 'renews in 41 d'], ['traffic', 'live']].map(([a, b]) => `<span style="display:flex;justify-content:space-between;align-items:center;gap:6px;padding:4px 7px;border-radius:5px;background:rgba(157,139,255,.14);border:1px solid rgba(157,139,255,.35);font:500 9px var(--font-mono);color:#e4defd"><span>✓ ${a}</span><span style="opacity:.6">${b}</span></span>`).join('')}</div>`
       case 'hunch': return `<div class="gen" style="background:repeating-linear-gradient(90deg,#1f5a2a 0 22px,#236a31 22px 44px)"><div style="position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 43px,rgba(255,255,255,.55) 43px 45px)"></div><span style="position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-4deg);background:#fff;color:#123;padding:6px 12px;border-radius:6px;font:800 16px var(--font-display)">MY TAKE ✓</span></div>`
+      case 'lookout': return `<div class="gen" style="background:radial-gradient(110% 110% at 80% 0%,#4a3510,#0b0e15 72%);padding:10% 9%;display:grid;gap:5px;align-content:center">${[['#fab83d', ':8000', 'api · orphaned'], ['#ed8f5c', ':3000', 'my-app · Claude'], ['#52d1a6', ':5173', 'dashboard · Codex'], ['#b88afa', 'TASK', 'sidekiq · WezTerm']].map(([c, b, t]) => `<span style="display:flex;align-items:center;gap:7px;font:500 9px var(--font-mono);color:#dfe3ea"><span style="min-width:42px;text-align:center;padding:3px 0;border-radius:5px;color:${c};border:1px ${b === 'TASK' ? 'dashed' : 'solid'} ${c}88;background:${b === 'TASK' ? 'transparent' : c + '22'};font-weight:700">${b}</span>${t}</span>`).join('')}</div>`
       case 'cleanup': return `<div class="gen" style="background:linear-gradient(180deg,#2a2440,#141024)">${[['#ffd166', 12, 58, 14], ['#ef476f', 30, 66, -10], ['#06d6a0', 50, 54, 8], ['#118ab2', 68, 64, -6], ['#ffd166', 82, 58, 18]].map(([c, x, y, r]) => `<span style="position:absolute;left:${x}%;top:${y}%;width:26px;height:26px;border-radius:5px;background:${c};transform:rotate(${r}deg);box-shadow:0 6px 0 rgba(0,0,0,.3)"></span>`).join('')}<span class="gtag" style="color:#ffd166">put the blue block in the bin</span></div>`
     }
     return ''

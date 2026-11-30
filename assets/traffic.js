@@ -20,6 +20,7 @@
     "/dice/": "/dice/",
     "/neon-dice/": "/neon-dice/",
     "/ember/": "/ember/",
+    "/lookout/": "/lookout/",
     "/liam/": "/liam/",
     "/optioneers/": "/optioneers/"
   };

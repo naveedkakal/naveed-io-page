@@ -142,6 +142,7 @@ for. Each article's JSON-LD declares the interview basis (`isBasedOn`), the styl
 - [Know That?](https://naveed.io/apps/knowthat.html)
 - [Burrow](https://naveed.io/apps/burrow.html)
 - [Ember](https://naveed.io/apps/ember.html)
+- [Lookout](https://naveed.io/lookout/): free, open-source native macOS menu bar app that shows the ports, background tasks and orphaned servers left running by AI coding agents (Claude, Codex, Antigravity) and terminal sessions
 
 ## Contact
 
