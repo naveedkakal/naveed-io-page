@@ -143,6 +143,7 @@ for. Each article's JSON-LD declares the interview basis (`isBasedOn`), the styl
 - [Burrow](https://naveed.io/apps/burrow.html)
 - [Ember](https://naveed.io/apps/ember.html)
 - [Lookout](https://naveed.io/lookout/): free, open-source native macOS menu bar app that shows the ports, background tasks and orphaned servers left running by AI coding agents (Claude, Codex, Antigravity) and terminal sessions
+- [Cribbage Quest](https://naveed.io/cribbage-quest/): real two-player cribbage for iPhone and iPad where every point scored is a hit in a fantasy battle; seven realms, a coach that grades every play, free with one optional $4.99 unlock. The page has a playable hand
 
 ## Contact
 

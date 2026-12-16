@@ -21,6 +21,7 @@
     "/neon-dice/": "/neon-dice/",
     "/ember/": "/ember/",
     "/lookout/": "/lookout/",
+    "/cribbage-quest/": "/cribbage-quest/",
     "/liam/": "/liam/",
     "/optioneers/": "/optioneers/"
   };

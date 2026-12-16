@@ -1135,6 +1135,11 @@
       g: ['FREE', '~25', 'MB of RAM'], stat: ['Swift 6', 'zero dependencies'],
       back: ['Walks each process’s parent chain, so a row reads “my-app · Next.js · Claude”, not a PID.', 'Flags servers whose agent already exited; one button clears them all.', 'Polls every 2.5s only while you look.'],
       links: [['naveed.io/lookout', 'lookout/']] },
+    { n: 'Cribbage Quest', cert: 'a1b0a5b', hue: 'cribbage', art: 'cribbage', pos: '72% 30%', type: 'a cribbage RPG · iPhone & iPad',
+      flav: 'Fifteen two, and the bear swings. Real cribbage, where every point you score is a hit.',
+      g: ['LIVE', '12.99M', 'hands checked'], stat: ['7 realms', '214 tests'],
+      back: ['Scores all 12,994,800 possible hands in a test and matches the published odds.', 'A coach grades every throw and shows what it would have kept.', 'Seven bosses, and each one bends a rule.'],
+      links: [['play a hand', 'cribbage-quest/'], ['App Store', 'https://apps.apple.com/us/app/cribbage-quest-card-rpg/id6840858593']] },
     { n: 'Cleanup Quest', cert: 'c0fda8f', hue: 'cleanup', art: 'gen:cleanup', type: 'a cleanup game for my kids · iOS',
       flav: 'Prop the phone up facing a messy room. It gives one spoken instruction at a time.',
       g: ['PAUSED', '40%', 'built'], stat: ['paused', 'QA has notes'],
@@ -1143,7 +1148,7 @@
   ]
   // six lead as full cards; the rest read as range, compact, so the binder says "loves to build", not "scattered"
   const LEAD = ['Weave', 'Burrow', 'Spitball', 'PicPost', 'Mispronounced', 'Know That?']
-  const REST = ['Codewrights', 'Traffic', 'Ember', 'Misra', 'OurWorkshop', 'Miscolored', 'PetalPost', 'Hunch', 'TV Cal', 'Car wash reviews', 'MH Build Studio', 'Hushbin', 'Lookout', 'Cleanup Quest']
+  const REST = ['Codewrights', 'Traffic', 'Cribbage Quest', 'Ember', 'Misra', 'OurWorkshop', 'Miscolored', 'PetalPost', 'Hunch', 'TV Cal', 'Car wash reviews', 'MH Build Studio', 'Hushbin', 'Lookout', 'Cleanup Quest']
   const byName = Object.fromEntries(CARDS.map((c) => [c.n, c]))
   CARDS.splice(0, CARDS.length, ...[...LEAD, ...REST].map((n) => byName[n]))
   function genArt(kind) {
