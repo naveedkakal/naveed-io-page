@@ -73,7 +73,6 @@ D("naveed.io", REG_NONE, DnsProvider(DSP_CLOUDFLARE),
   // ---- Fly.io apps -------------------------------------------------------
   CNAME("misra", "misra.fly.dev."),
   CNAME("mf", "mflaundry.fly.dev."),
-  CNAME("mh", "mh-handcraft.fly.dev."),
   CNAME("miscolored", "miscolored.fly.dev."),
   CNAME("mispronounced", "mispronounced.fly.dev."),
   CNAME("hushbin", "53qd5zx.blinkpad.fly.dev."),
